@@ -50,9 +50,9 @@ Example:
 $NTSC Region, $PAL Region       ; Game name as a note for easy recognition
 
 
+### Latest 7800GD.CHT File
 
-
-
+Check for the latest version of the [7800GD.CHT File](https://github.com/TheGent/Retro-HQ-7800-GD-Cheat-Tool/tree/main/7800GD.CHT%20File) so you are up to date with the latest file.
 
 
 
