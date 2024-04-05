@@ -7,7 +7,7 @@ This is a simple visual basic front end for [7800GD-Cheat](https://github.com/Re
 
 ### To use the project
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_2.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool2.png)
 
 Make sure you place Retro HQ 7800 GD Cheat Tool.exe, 7800GD.CHT and your Rom renamed to rom.a78 in the same directory
 
@@ -19,25 +19,25 @@ Launch the project and use the drop down bar to select your option
 
 ### To use Parse 7800GD.CHT
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_3.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool3.png)
 
 Make the selection to Parse 7800GD.CHT and then
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_3a.png) ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_3b.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool3a.png) ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_3b.png)
 
 Click Submit and it will display the information in the command prompt window and If it has passed it will display like the above image.
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_3c.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool3c.png)
 
 If it has failed the parse it will show what has failed and what the line:row is
 
 ### To use Check rom.a78
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_4.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool4.png)
 
 Make the selection to Check rom.a78 and then
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_4a.png) ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_4b.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool4a.png) ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_4b.png)
 
 Click Submit and it will display the information in the command prompt window like the above image.
 
