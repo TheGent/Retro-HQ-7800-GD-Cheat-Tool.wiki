@@ -1,6 +1,5 @@
 Welcome to Retro-HQ-7800-GD-Cheat-Tool
-
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool1.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_1.png)
 
 This is a simple visual basic front end for [7800GD-Cheat](https://github.com/RetroHQ/7800GD-Cheat) which is a command line tool to validate the 7800GD.CHT file and help generate CRC's for A78 ROM files.
 
@@ -17,7 +16,7 @@ Launch the project and use File or the the drop down bar to select your option
 
 ### To use Parse 7800GD.CHT
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool2.png) or ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool3.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_2.png)  or  ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3.png)
 
 Make the selection to Parse 7800GD.CHT and then
 
