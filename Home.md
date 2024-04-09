@@ -21,21 +21,25 @@ Launch the project and use File or the the drop down bar to select your option
 
 or 
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3.png)![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3a.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3.png)
 
-Make the selection to Parse 7800GD.CHT and then click Submit
+Make the selection to Parse 7800GD.CHT 
+
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3a.png)
+
+and then click Submit
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3b.png)
 
-to display the information in the command prompt window and If it has passed it will display like the above image.
+the information will be displayed in the command prompt window and If it has passed it will display like the above image.
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool3c.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3c.png)
 
-If it has failed the parse it will show what has failed and what the line:row is
+If it has failed the parse it will show what has failed and what the line:row is for you to check and fix until it parses.
 
 ### To use Rom Information
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool4.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4.png)
 
 Make the selection to Check rom.a78 and then
 
