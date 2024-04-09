@@ -65,6 +65,10 @@ Click copy to clipboard if you would like to paste it to a text file.
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4f.png)
 
+You will will then get a message telling you that the data was saved to clipboard
+
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4g.png)
+
 It will look like this on pasting to a text file for you to save if you so choose.
 
 ### Latest 7800GD.CHT File
