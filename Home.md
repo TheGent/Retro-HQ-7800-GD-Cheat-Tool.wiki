@@ -7,7 +7,7 @@ This is a simple visual basic front end for [7800GD-Cheat](https://github.com/Re
 
 ### To use the project
 
-Make sure you place Retro HQ 7800 GD Cheat Tool.exe, 7800GD.CHT and your Rom renamed to rom.a78 in the same directory
+Make sure you place Retro HQ 7800 GD Cheat Tool.exe, 7800GD.CHT and your Rom in the same directory
 
 Launch the project and use File or the the drop down bar to select your option
 
