@@ -12,7 +12,7 @@ Make sure you place Retro HQ 7800 GD Cheat Tool.exe, 7800GD.CHT and your Rom in 
 Launch the project and use File or the the drop down bar to select your option
 
 1. Parse 7800GD.CHT file (This requires you have to file named 7800GD.CHT)
-2. ROM Information (This displays the Name and CRC of a ROM to use in 7800GD.CHT 
+2. ROM Information (This displays the Name and CRC of a ROM to use with 7800GD.CHT)
 
 
 ### To use Parse 7800GD.CHT
