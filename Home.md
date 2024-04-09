@@ -87,7 +87,7 @@ and then click Submit
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_5c.png)
 
-The 7800 GD Cheat Management dialog will n ow be open and ready to use.
+The 7800 GD Cheat Management dialog will now be open and ready to use.
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_5d.png)
 
