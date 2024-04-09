@@ -7,19 +7,17 @@ This is a simple visual basic front end for [7800GD-Cheat](https://github.com/Re
 
 ### To use the project
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool2.png)
-
 Make sure you place Retro HQ 7800 GD Cheat Tool.exe, 7800GD.CHT and your Rom renamed to rom.a78 in the same directory
 
-Launch the project and use the drop down bar to select your option
+Launch the project and use File or the the drop down bar to select your option
 
 1. Parse 7800GD.CHT file (This requires you have to file named 7800GD.CHT)
-2. Check rom.a78 (This displays the crc of rom.a78 to use in 7800GD.CHT (This requires you have the rom named rom.a78)
+2. ROM Information (This displays the Name and CRC of a ROM to use in 7800GD.CHT 
 
 
 ### To use Parse 7800GD.CHT
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool3.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool2.png) or ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool3.png)
 
 Make the selection to Parse 7800GD.CHT and then
 
@@ -31,7 +29,7 @@ Click Submit and it will display the information in the command prompt window an
 
 If it has failed the parse it will show what has failed and what the line:row is
 
-### To use Check rom.a78
+### To use Rom Information
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool4.png)
 
@@ -39,7 +37,7 @@ Make the selection to Check rom.a78 and then
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool4a.png) ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_4b.png)
 
-Click Submit and it will display the information in the command prompt window like the above image.
+Click Submit and it will display the information of the rom like the above image.
 
 ROM.a78 (Rename this to what the actual rom name as a note for the in the 7800GD.CHT file) : $crc to use in the 7800GD.CHT file.
 
