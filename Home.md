@@ -41,20 +41,31 @@ If it has failed the parse it will show what has failed and what the line:row is
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4.png)
 
-Make the selection to Check rom.a78 and then
+or
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool4a.png) ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/tool_4b.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4a.png)
 
-Click Submit and it will display the information of the rom like the above image.
+Make the selection of ROM Information
 
-ROM.a78 (Rename this to what the actual rom name as a note for the in the 7800GD.CHT file) : $crc to use in the 7800GD.CHT file.
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4b.png)
 
-Example:
+and then click Submit
 
-#$1e8a1819,$49d2c0c6		;Xevious (NTSC) (Atari) (1987) (75FC124F) & Xevious (PAL) (Atari) (1987) (D5AC738B)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4c.png)
 
-$NTSC Region, $PAL Region       ; Game name as a note for easy recognition
+then select the ROM you want to display Internal Name and CRC for and click Open
 
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4d.png)
+
+the information will then be displayed as shown above
+
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4e.png)
+
+Click copy to clipboard if you would like to paste it to a text file.
+
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4f.png)
+
+It will look like this on pasting to a text file for you to save if you so choose.
 
 ### Latest 7800GD.CHT File
 
