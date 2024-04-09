@@ -17,7 +17,9 @@ Launch the project and use File or the the drop down bar to select your option
 
 ### To use Parse 7800GD.CHT
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_2.png)  or 
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_2.png)
+
+or 
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3.png)
 
