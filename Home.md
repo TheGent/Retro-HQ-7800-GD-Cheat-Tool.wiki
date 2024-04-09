@@ -21,13 +21,9 @@ Launch the project and use File or the the drop down bar to select your option
 
 or 
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3.png)![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3a.png)
 
-Make the selection to Parse 7800GD.CHT
-
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3a.png)
-
- and then click Submit
+Make the selection to Parse 7800GD.CHT and then click Submit
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_3b.png)
 
