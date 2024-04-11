@@ -93,7 +93,7 @@ The 7800 GD Cheat Management dialog will now be open and ready to use.
 
 Click on the Open 7800GD.CHT
 
-![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/cheat_image_5e.png)
+![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_5e.png)
 
 and then select the 7800GD.CHT file and click Open.
 
