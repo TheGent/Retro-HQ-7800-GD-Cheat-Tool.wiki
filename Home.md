@@ -31,13 +31,13 @@ and then click Submit
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/parse_image_3b.png)
 
-the information will be displayed in the command prompt window and If it has passed it will display like the above image.
+the information will be displayed in a new window and If it has passed it will display like the above image.
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/parse_image_3c.png)
 
 If it has failed the parse it will show what has failed and what the line:row is for you to check and fix until it parses.
 
-### To use Rom Information
+### To use ROM Information
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4.png)
 
