@@ -39,7 +39,7 @@ If it has failed the parse it will show what has failed and what the line:row is
 
 ### Parse And Edit 7800GD.CHT Video
 
-[![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.mp4)
+[![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.mp4)
 
 To use the the goto line function, you use CTRL+G
 
@@ -174,6 +174,12 @@ Select the 7800GD.CHT file and click Yes to the Do you want to replace it? Messa
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/cheat_image_6p.png)
 
 The file has now been saved. If you are done click on the Close button to return to the main application, or repeat to add another game.
+
+### Add New Cheat Video
+
+[![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.mp4)
+
+Press CTRL & Click to open in a new tab.
 
 
 ### Latest 7800GD.CHT File
