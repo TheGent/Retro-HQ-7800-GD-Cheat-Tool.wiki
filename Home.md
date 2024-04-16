@@ -39,7 +39,7 @@ If it has failed the parse it will show what has failed and what the line:row is
 
 ### Parse And Edit 7800GD.CHT Video
 
-To use the the goto line function, use CTRL+G
+To use the goto line function, use CTRL+G
 
 [![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.mp4)
 
