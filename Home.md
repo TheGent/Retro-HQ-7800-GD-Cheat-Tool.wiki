@@ -41,7 +41,9 @@ If it has failed the parse it will show what has failed and what the line:row is
 
 [![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.mp4)
 
-Press CTRL & Click together to open a new tab.
+To use the the goto line function, you use CTRL+G
+
+Press CTRL & Click together to open the video a new tab.
 
 ### To use ROM Information
 
