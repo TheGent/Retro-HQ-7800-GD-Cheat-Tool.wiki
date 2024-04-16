@@ -179,7 +179,7 @@ The file has now been saved. If you are done click on the Close button to return
 
 [![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat2.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.mp4)
 
-Press CTRL & Click to open in a new tab.
+Press CTRL & Click together to open the video a new tab.
 
 
 ### Latest 7800GD.CHT File
