@@ -41,7 +41,7 @@ If it has failed the parse it will show what has failed and what the line:row is
 
 To use the goto line function, use CTRL+G
 
-[![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.mp4)
+[![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht2.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.mp4)
 
 Press CTRL & Click together to open the video a new tab.
 
@@ -177,7 +177,7 @@ The file has now been saved. If you are done click on the Close button to return
 
 ### Add New Cheat Video
 
-[![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.mp4)
+[![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat2.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.mp4)
 
 Press CTRL & Click to open in a new tab.
 
