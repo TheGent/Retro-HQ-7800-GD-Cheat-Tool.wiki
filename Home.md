@@ -41,6 +41,8 @@ If it has failed the parse it will show what has failed and what the line:row is
 
 [![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Add_New_Cheat.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.mp4)
 
+Press CTRL & Click together to open a new tab.
+
 ### To use ROM Information
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4.png)
