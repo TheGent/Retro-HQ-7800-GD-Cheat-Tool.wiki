@@ -37,6 +37,10 @@ the information will be displayed in a new window and If it has passed it will d
 
 If it has failed the parse it will show what has failed and what the line:row is for you to check and fix until it parses.
 
+### Parse And Edit 7800GD.CHT Video
+
+[![Press Here To Play](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.png)](https://emucheats.emulation64.com/github/7800GD_CheatTool/video/Parsing_Editing_cht.mp4)
+
 ### To use ROM Information
 
 ![](https://emucheats.emulation64.com/github/7800GD_CheatTool/images/image_4.png)
